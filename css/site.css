@@ -363,17 +363,28 @@ body > .top,
 .thesis-belief,
 .thesis-close {
   display: block;
-  width: 100%;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
   text-align: center;
 }
 
-/* Line 1: keep as one visual line on desktop; avoid 因/此 mid-break */
+/* Line 1: keep as one visual line on desktop; avoid mid-phrase break */
 .thesis-lead {
   font-size: clamp(1.35rem, 2.8vw, 2.15rem);
   line-height: 1.4;
   color: var(--ink);
-  max-width: none;
   text-wrap: pretty;
+}
+
+/* English lead is longer: roomy measure + slightly smaller type so nowrap still centers */
+html[lang="en"] .hero-inner {
+  max-width: min(var(--max), 66rem);
+}
+
+html[lang="en"] .thesis-lead {
+  font-size: clamp(1.12rem, 2.2vw, 1.72rem);
+  letter-spacing: -0.015em;
 }
 
 .thesis-belief {
@@ -392,9 +403,6 @@ html[lang="en"] .thesis-belief {
 @media (min-width: 900px) {
   .thesis-belief {
     white-space: nowrap;
-  }
-
-  html[lang="en"] .thesis-belief {
     max-width: none;
   }
 }
@@ -407,10 +415,28 @@ html[lang="en"] .thesis-belief {
   letter-spacing: -0.02em;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 1100px) {
   .thesis-lead {
+    /* Box must size to glyphs — width:100% + nowrap left-aligns overflow and looks off-center */
     white-space: nowrap;
+    width: max-content;
+    max-width: none;
   }
+}
+
+@media (min-width: 900px) and (max-width: 1099px) {
+  /* EN line 1 can wrap at mid widths; balance within the centered measure */
+  html[lang="en"] .thesis-lead {
+    white-space: normal;
+    width: fit-content;
+    max-width: 100%;
+    text-wrap: balance;
+  }
+}
+
+.display,
+.hero-inner {
+  overflow: visible;
 }
 
 .hero-brand {
@@ -511,11 +537,18 @@ html[lang="en"] .thesis-belief {
 }
 
 .product-lead {
-  max-width: 38em;
-  font-size: clamp(1.05rem, 2vw, 1.25rem);
-  line-height: 1.7;
+  max-width: min(100%, 52rem);
+  font-size: clamp(1.05rem, 2vw, 1.2rem);
+  line-height: 1.65;
   color: var(--ink-2);
   margin-bottom: 2.5rem;
+}
+
+@media (min-width: 1100px) {
+  .product-lead {
+    white-space: nowrap;
+    max-width: none;
+  }
 }
 
 .product-panel {
