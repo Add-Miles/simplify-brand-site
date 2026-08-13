@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "simplify-net-redesign（品牌站）+ FDE 元系统",
+  "stage": "Discovery",
+  "allow_implementation": false,
+  "spike": false,
+  "updated": "2026-08-11",
+  "notes": "品牌站业务实现未放行。ai-product-fde-system/ 与 docs/fde/ 在 always_allow 内可改。",
+  "checklist": {
+    "brief": false,
+    "external_constraints": false,
+    "core_assumptions": false,
+    "resource_box": false,
+    "workflow": false,
+    "solution_shape": false,
+    "evaluation_kill": false,
+    "irreversible_risks_l1_or_l2": false
+  }
+}

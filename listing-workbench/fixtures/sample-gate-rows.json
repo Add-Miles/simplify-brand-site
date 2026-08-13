@@ -1,0 +1,25 @@
+{
+  "brand": "ThermoPeak",
+  "protectedKeywords": ["ThermoPeak"],
+  "rows": [
+    {
+      "sku": "BOTTLE-01-NEW",
+      "source": "Stainless Steel Water Bottle Vacuum Insulated Double Wall Thermos Flask Keeps Drinks Cold 24 Hours Hot 12 Hours Leak Proof BPA Free Sports Gym Travel Office Camping Hiking Bottles for Men Women Kids BEST SELLER",
+      "title": "ThermoPeak 30oz Insulated Bottle — Keeps Cold 24h, Gym Travel",
+      "highlights": "316 steel, leakproof lid, hot 12h",
+      "mediaExempt": false
+    },
+    {
+      "sku": "BOTTLE-BAD",
+      "title": "ThermoPeak BEST SELLER Bottle!!!",
+      "highlights": "great deal,",
+      "mediaExempt": false
+    },
+    {
+      "sku": "BOTTLE-OK",
+      "title": "ThermoPeak 30oz Insulated Bottle for Gym & Travel",
+      "highlights": "Keeps cold 24h, leakproof lid",
+      "mediaExempt": false
+    }
+  ]
+}

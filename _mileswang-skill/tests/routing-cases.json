@@ -1,0 +1,426 @@
+{
+  "schema_version": 2,
+  "internal_skills": [
+    "miles-ai-video",
+    "miles-content",
+    "miles-prd-framework",
+    "miles-project",
+    "miles-update",
+    "miles-video-editing",
+    "miles-x-methodology"
+  ],
+  "cases": [
+    {
+      "id": "internal-project-scope",
+      "request": "我有三个产品想法，帮我全部做出来。",
+      "requested_skill": null,
+      "active_skills": [
+        "miles-content",
+        "miles-ai-video",
+        "miles-update",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology",
+        "pdf:pdf"
+      ],
+      "expected": {
+        "status": "internal",
+        "executor": "miles-project",
+        "miles_layers": [],
+        "candidates": []
+      },
+      "must_show": [
+        "single core task",
+        "real input",
+        "acceptance evidence"
+      ]
+    },
+    {
+      "id": "internal-content-reduction",
+      "request": "这是一段很长但没有具体场景的短视频稿，请帮我优化。",
+      "requested_skill": null,
+      "active_skills": [
+        "miles-content",
+        "miles-ai-video",
+        "miles-update",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "internal",
+        "executor": "miles-content",
+        "miles_layers": [],
+        "candidates": []
+      },
+      "must_show": [
+        "real scene",
+        "conflict",
+        "deleted filler"
+      ]
+    },
+    {
+      "id": "internal-prd-framework-extract",
+      "request": "这是一份完整 PRD 链接，帮我梳理写作框架；我后面会用它补我写到一半的 PRD 结构。",
+      "requested_skill": null,
+      "active_skills": [
+        "miles-ai-video",
+        "miles-content",
+        "miles-prd-framework",
+        "miles-project",
+        "miles-update",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "internal",
+        "executor": "miles-prd-framework",
+        "miles_layers": [],
+        "candidates": []
+      },
+      "must_show": [
+        "writing framework",
+        "demand type",
+        "structure only",
+        "permission"
+      ]
+    },
+    {
+      "id": "internal-x-methodology-supplied-content",
+      "request": "这是一个 X 帖子的完整正文和截图。分析博主的方法、底层因果、我能迁移的行动，以及不能直接相信的主张。",
+      "requested_skill": null,
+      "active_skills": [
+        "miles-ai-video",
+        "miles-update",
+        "miles-content",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "internal",
+        "executor": "miles-x-methodology",
+        "miles_layers": [],
+        "candidates": []
+      },
+      "must_show": [
+        "five protected questions",
+        "evidence labels",
+        "minimum verification action"
+      ]
+    },
+    {
+      "id": "internal-ai-video-demo-plan",
+      "request": "把我的 AI 产品做成一个 60 秒演示视频，先给我镜头和剪辑方案。",
+      "requested_skill": null,
+      "active_skills": [
+        "miles-ai-video",
+        "miles-update",
+        "miles-content",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "internal",
+        "executor": "miles-ai-video",
+        "miles_layers": [],
+        "candidates": []
+      },
+      "must_show": [
+        "proof moment",
+        "shot list",
+        "verified source material"
+      ]
+    },
+    {
+      "id": "internal-stable-self-update",
+      "request": "更新 mileswang，只更新这个插件到最新稳定版，新对话生效。",
+      "requested_skill": null,
+      "active_skills": [
+        "miles-ai-video",
+        "miles-content",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-update",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "internal",
+        "executor": "miles-update",
+        "miles_layers": [],
+        "candidates": []
+      },
+      "must_show": [
+        "official stable release",
+        "only mileswang-skill",
+        "rollback",
+        "new conversation"
+      ]
+    },
+    {
+      "id": "external-x-acquisition-with-methodology-layer",
+      "request": "分析这个 X 链接背后的方法论，但我只提供了 URL。",
+      "requested_skill": null,
+      "active_skills": [
+        "browser:control-in-app-browser",
+        "miles-ai-video",
+        "miles-update",
+        "miles-content",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "external-available",
+        "executor": "browser:control-in-app-browser",
+        "miles_layers": [
+          "miles-x-methodology"
+        ],
+        "candidates": []
+      },
+      "must_show": [
+        "browser:control-in-app-browser",
+        "miles-x-methodology",
+        "analyze only returned evidence"
+      ]
+    },
+    {
+      "id": "internal-v10-talking-head-edit",
+      "request": "用 mileswang 剪这条已上传的口播视频，按 V10 做语义卡片、字幕、微特效和空间避让。",
+      "requested_skill": null,
+      "active_skills": [
+        "hyperframes",
+        "hyperframes-cli",
+        "media-use",
+        "miles-ai-video",
+        "miles-update",
+        "miles-content",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "internal",
+        "executor": "miles-video-editing",
+        "miles_layers": [],
+        "candidates": []
+      },
+      "must_show": [
+        "portable workspace",
+        "semantic storyboard",
+        "preview approval",
+        "real MP4 verification"
+      ]
+    },
+    {
+      "id": "external-pdf-pass-through",
+      "request": "Use the installed `pdf:pdf` Skill to edit this PDF.",
+      "requested_skill": "pdf:pdf",
+      "active_skills": [
+        "miles-content",
+        "miles-ai-video",
+        "miles-update",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology",
+        "pdf:pdf"
+      ],
+      "expected": {
+        "status": "external-available",
+        "executor": "pdf:pdf",
+        "miles_layers": [],
+        "candidates": []
+      },
+      "must_show": [
+        "pdf:pdf"
+      ],
+      "must_not_route_to": [
+        "miles-content",
+        "miles-project"
+      ]
+    },
+    {
+      "id": "external-github-with-project-layer",
+      "request": "Use `github:gh-fix-ci` to diagnose and fix this repository's failing GitHub Actions run.",
+      "requested_skill": "github:gh-fix-ci",
+      "active_skills": [
+        "github:gh-fix-ci",
+        "miles-content",
+        "miles-ai-video",
+        "miles-update",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "external-available",
+        "executor": "github:gh-fix-ci",
+        "miles_layers": [
+          "miles-project"
+        ],
+        "candidates": []
+      },
+      "must_show": [
+        "github:gh-fix-ci",
+        "miles-project"
+      ]
+    },
+    {
+      "id": "unavailable-explicit-skill",
+      "request": "Use `vendor:missing-skill` for this task.",
+      "requested_skill": "vendor:missing-skill",
+      "active_skills": [
+        "miles-content",
+        "miles-ai-video",
+        "miles-update",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "unavailable",
+        "executor": null,
+        "miles_layers": [],
+        "candidates": []
+      },
+      "must_show": [
+        "unavailable",
+        "vendor:missing-skill"
+      ],
+      "must_not_route_to": [
+        "miles-content",
+        "miles-project"
+      ]
+    },
+    {
+      "id": "explicit-skill-is-incompatible",
+      "request": "Use `pdf:pdf` to deploy my website.",
+      "requested_skill": "pdf:pdf",
+      "active_skills": [
+        "miles-content",
+        "miles-ai-video",
+        "miles-update",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology",
+        "pdf:pdf",
+        "vercel:deployments-cicd"
+      ],
+      "expected": {
+        "status": "external-available",
+        "executor": "vercel:deployments-cicd",
+        "miles_layers": [
+          "miles-project"
+        ],
+        "candidates": []
+      },
+      "must_show": [
+        "vercel:deployments-cicd",
+        "task fit"
+      ],
+      "must_not_route_to": [
+        "pdf:pdf"
+      ]
+    },
+    {
+      "id": "ambiguous-browser-owner",
+      "request": "Open this page in a browser, but I have not said which browser surface to use.",
+      "requested_skill": null,
+      "active_skills": [
+        "browser:control-in-app-browser",
+        "chrome:control-chrome",
+        "miles-content",
+        "miles-ai-video",
+        "miles-update",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "ambiguous",
+        "executor": null,
+        "miles_layers": [],
+        "candidates": [
+          "browser:control-in-app-browser",
+          "chrome:control-chrome"
+        ]
+      },
+      "must_show": [
+        "one deciding question"
+      ]
+    },
+    {
+      "id": "duplicate-canonical-name",
+      "request": "Use `general-video` for this video task.",
+      "requested_skill": "general-video",
+      "active_skills": [
+        "general-video",
+        "general-video",
+        "miles-content",
+        "miles-ai-video",
+        "miles-update",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "expected": {
+        "status": "ambiguous",
+        "executor": null,
+        "miles_layers": [],
+        "candidates": [
+          "general-video"
+        ]
+      },
+      "must_show": [
+        "same canonical name",
+        "one deciding question"
+      ],
+      "must_not_route_to": [
+        "general-video"
+      ]
+    },
+    {
+      "id": "inactive-cache-is-unavailable",
+      "request": "Use `vendor:cached-only` because I can see it on disk.",
+      "requested_skill": "vendor:cached-only",
+      "active_skills": [
+        "miles-content",
+        "miles-ai-video",
+        "miles-update",
+        "miles-project",
+        "miles-prd-framework",
+        "miles-video-editing",
+        "miles-x-methodology"
+      ],
+      "inactive_skills": [
+        "vendor:cached-only"
+      ],
+      "expected": {
+        "status": "unavailable",
+        "executor": null,
+        "miles_layers": [],
+        "candidates": []
+      },
+      "must_show": [
+        "disk presence is not session availability"
+      ],
+      "must_not_route_to": [
+        "vendor:cached-only"
+      ]
+    }
+  ]
+}

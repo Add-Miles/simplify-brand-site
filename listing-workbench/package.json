@@ -1,0 +1,19 @@
+{
+  "name": "listing-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Amazon 2026-07-27 listing batch workbench — header map, audit, compliance gate (no UI)",
+  "bin": {
+    "listing-workbench": "./bin/workbench.mjs"
+  },
+  "scripts": {
+    "audit": "node bin/workbench.mjs audit fixtures/sample-catalog.csv",
+    "gate": "node bin/workbench.mjs gate fixtures/sample-gate-rows.json",
+    "rewrite": "node bin/workbench.mjs rewrite fixtures/sample-catalog.csv --out out/rewrite",
+    "pipeline": "node bin/workbench.mjs pipeline fixtures/sample-catalog.csv --out out/pipeline"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

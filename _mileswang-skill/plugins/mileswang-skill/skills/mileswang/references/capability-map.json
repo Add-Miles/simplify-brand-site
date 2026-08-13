@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "capabilities": [
+    {
+      "id": "project-execution",
+      "state": "released-owned",
+      "executor": "miles-project",
+      "evidence": "bundled-and-contract-tested"
+    },
+    {
+      "id": "creator-content",
+      "state": "released-owned",
+      "executor": "miles-content",
+      "evidence": "bundled-and-contract-tested"
+    },
+    {
+      "id": "ai-video-planning-and-review",
+      "state": "released-owned",
+      "executor": "miles-ai-video",
+      "evidence": "bundled-and-routing-contract-tested"
+    },
+    {
+      "id": "x-methodology-analysis",
+      "state": "candidate-owned",
+      "executor": "miles-x-methodology",
+      "evidence": "contract-tested-awaiting-real-session-and-user-acceptance"
+    },
+    {
+      "id": "semantic-video-editing",
+      "state": "released-owned",
+      "executor": "miles-video-editing",
+      "evidence": "two-real-video-renders-user-accepted-clean-install-and-contract-tested"
+    },
+    {
+      "id": "stable-self-update",
+      "state": "released-owned",
+      "executor": "miles-update",
+      "evidence": "real-v0.2-to-v0.3-upgrade-rollback-contract-and-release-tested"
+    },
+    {
+      "id": "prd-framework-learning",
+      "state": "candidate-owned",
+      "executor": "miles-prd-framework",
+      "evidence": "contract-tested-awaiting-real-session-and-user-acceptance"
+    },
+    {
+      "id": "external-specialists",
+      "state": "external-runtime",
+      "executor": null,
+      "evidence": "current-active-catalog-only"
+    },
+    {
+      "id": "personal-decision-tracking",
+      "state": "future-candidate",
+      "executor": null,
+      "evidence": "requires-real-input-golden-sample-and-acceptance"
+    },
+    {
+      "id": "personal-research-workflow",
+      "state": "future-candidate",
+      "executor": null,
+      "evidence": "requires-real-input-golden-sample-and-acceptance"
+    },
+    {
+      "id": "business-problem-diagnosis",
+      "state": "future-candidate",
+      "executor": null,
+      "evidence": "requires-real-input-golden-sample-and-acceptance"
+    },
+    {
+      "id": "benchmark-selection",
+      "state": "future-candidate",
+      "executor": null,
+      "evidence": "requires-real-input-golden-sample-and-acceptance"
+    },
+    {
+      "id": "creator-performance-retrospective",
+      "state": "future-candidate",
+      "executor": null,
+      "evidence": "requires-real-input-golden-sample-and-acceptance"
+    },
+    {
+      "id": "script-retention-diagnosis",
+      "state": "future-candidate",
+      "executor": null,
+      "evidence": "requires-real-input-golden-sample-and-acceptance"
+    },
+    {
+      "id": "personal-learning-loop",
+      "state": "future-candidate",
+      "executor": null,
+      "evidence": "requires-real-input-golden-sample-and-acceptance"
+    },
+    {
+      "id": "agent-workbench-governance",
+      "state": "future-candidate",
+      "executor": null,
+      "evidence": "requires-real-input-golden-sample-and-acceptance"
+    },
+    {
+      "id": "content-publishing-workflow",
+      "state": "future-candidate",
+      "executor": null,
+      "evidence": "requires-real-input-golden-sample-and-acceptance"
+    }
+  ]
+}

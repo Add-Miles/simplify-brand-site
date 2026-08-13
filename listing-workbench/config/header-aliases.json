@@ -1,0 +1,14 @@
+{
+  "sku": ["sku", "sellersku", "merchantsku", "vendorsku", "itemsku", "modelnumber", "externalid", "vendorcode"],
+  "asin": ["asin", "asin1", "productid", "childasin", "amazonasin"],
+  "title": ["itemname", "productname", "title", "producttitle", "name", "displayname"],
+  "brand": ["brand", "brandname", "manufacturer"],
+  "category": ["producttype", "category", "itemtype", "itemtypekeyword", "recommendedbrowsenodes", "productcategory", "productgroup", "browsenode"],
+  "marketplace": ["marketplace", "market", "country", "store"],
+  "item_highlights": ["itemhighlights", "highlights", "itemhighlight", "generickeywords"],
+  "bullets": ["bullets", "bulletpoints", "bulletpoint1", "keyproductfeatures", "productdescription"],
+  "protected_terms": ["protectedterms", "mustkeep", "protectedkeywords"],
+  "parent_sku": ["parentsku", "parent", "parentasin"],
+  "description": ["description", "productdescription"],
+  "backend_search_terms": ["backendsearchterms", "searchterms", "generickeywords"]
+}

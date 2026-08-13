@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "updated": "2026-08-11",
+  "description": "列入即强制 FDE：无 GATE 或未放行时，业务 Write 被 L1 deny",
+  "roots": [
+    {
+      "path": "/Users/wangdingwen/闲鱼",
+      "require_gate": true,
+      "always_allow_prefixes": [
+        "AGENTS.md",
+        "docs/fde/",
+        ".cursor/",
+        "hooks/",
+        "tests/test_publish_guard.py",
+        "tests/test_fde_gate.py",
+        "scripts/check_compliance.py",
+        "data/compliance/"
+      ]
+    },
+    {
+      "path": "/Users/wangdingwen/mileswang-world",
+      "require_gate": true,
+      "always_allow_prefixes": [
+        "AGENTS.md",
+        "docs/fde/",
+        ".cursor/"
+      ]
+    },
+    {
+      "path": "/Users/wangdingwen/simplify-net-redesign",
+      "require_gate": true,
+      "always_allow_prefixes": [
+        "AGENTS.md",
+        "ai-product-fde-system/",
+        "docs/fde/",
+        ".cursor/",
+        ".agents/"
+      ]
+    },
+    {
+      "path": "/Users/wangdingwen/海外电商",
+      "require_gate": true,
+      "always_allow_prefixes": [
+        "AGENTS.md",
+        "docs/fde/",
+        ".cursor/"
+      ]
+    }
+  ]
+}
