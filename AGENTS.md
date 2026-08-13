@@ -89,5 +89,16 @@ Problem → Constraint → Workflow → Solution Shape → [Spec]
 | 反馈协议 | `ai-product-fde-system/FEEDBACK_LOOP.md` |
 | 机读闸 | `docs/fde/GATE.json` |
 
-L1：`~/.cursor/hooks/fde-gate.py` · `publish-guard.py`  
+L1：`~/.cursor/hooks/fde-gate.py` · `publish-guard.py` 
 全局 Rule：`~/.cursor/rules/fde-global-mandatory.mdc`
+
+---
+
+## Cursor Cloud specific instructions
+
+本仓库有两个可运行产物，都**零外部依赖**（无 `npm install`，无 lockfile）：
+
+- **Simplify 品牌静态站**（根目录 `index.html` + `css/` + `js/` + `assets/` + `en/`）。用纯静态服务器跑，见 `README.md`：`python3 -m http.server 5173` → `http://localhost:5173/`（英文版 `http://localhost:5173/en/`）。无构建步骤，改文件后刷新即可。`deploy-flashlaunch/` 是另一份可独立静态托管的站点。
+- **`listing-workbench/`** Node CLI（Amazon 标题批处理，`type: module`，仅用 Node 内置模块）。命令见 `listing-workbench/README.md`。注意退出码语义：`0`=全过、`2`=有门禁失败或需人审、`1`=用法错误——所以 `gate` 样例返回 `2` 是**预期正常**，不是环境故障。
+
+无 lint、无自动化测试、无构建配置（不存在 eslint/jest/vitest 等）。CLI 输出写到 `listing-workbench/out/`，该目录未被 `.gitignore` 忽略，跑完记得清理，勿提交。
